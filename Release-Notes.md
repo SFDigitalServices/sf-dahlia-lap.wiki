@@ -1,9 +1,12 @@
 ## Release History
-[TBD LAP V1.1 Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lap-v1-release)
-[TBD Lease Up Release] (https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lap-v1-release)
+* [TBD LAP V1.1 Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lap-v1-release)
+* [TBD Lease Up Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lease-up-release)
 
 
-### TBD Lease Up Release
+***
+
+
+## TBD Lease Up Release
 Release Testing URL: https://dahlia-lap-preprod.herokuapp.com/
 
 This release includes features including the lease up application's table and some of the supplemental application sections. (Chris to update with more details of the release in layman's terms.)
