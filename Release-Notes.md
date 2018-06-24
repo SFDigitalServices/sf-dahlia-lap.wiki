@@ -1,6 +1,6 @@
 ## Release History
-* [TBD LAP V1.1 Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lap-v1-release)
-* [TBD Lease Up Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lease-up-release)
+* [(TBD) LAP V1.1 Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lap-v1-release)
+* [(TBD) Lease Up Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lease-up-release)
 
 
 ***
