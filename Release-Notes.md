@@ -1,3 +1,8 @@
+# Release History
+[TBD LAP V1.1 Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lap-v1-release)
+
+
+
 ### TBD Lease Up Release
 Release Testing URL: https://dahlia-lap-preprod.herokuapp.com/
 
@@ -42,7 +47,7 @@ Chores/refactor navigation #155053050
 
 ---------------------
 
-## TBD LAP V1 Release
+## TBD LAP V1.1 Release
 Release Testing URL: https://dahlia-lapv1-full.herokuapp.com/
 ### Features
    - Implement alice griffith preference on short form application
