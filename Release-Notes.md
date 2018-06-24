@@ -1,4 +1,4 @@
-## 2018-06-20 Release
+## 2018-06-20 LAP V1 Release
 Release Testing URL: https://dahlia-lapv1-full.herokuapp.com/
 ### Features
    - Implement alice griffith preference on short form application
