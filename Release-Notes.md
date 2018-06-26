@@ -32,15 +32,15 @@ This release includes features including the lease up application's table and so
   - Features/Signs user out of Salesforce and LAP application #157983608
 
 ### Chores:
-Component Prep for Lease Up #154062910
-Setup basic testing framework for the stack #156934719
-Chores/Leasing Agent shortForm endpoint #155602623
-Chores/additional components #157021054
-Chores/table columns #156586034
-Chores/refactor controller #157578818 
-Chores/add overcommit #157123836
-Chores/lease up nav toggle #157661530
-Chores/refactor navigation #155053050 
+- Component Prep for Lease Up #154062910
+- Setup basic testing framework for the stack #156934719
+- Chores/Leasing Agent shortForm endpoint #155602623
+- Chores/additional components #157021054
+- Chores/table columns #156586034
+- Chores/refactor controller #157578818 
+- Chores/add overcommit #157123836
+- Chores/lease up nav toggle #157661530
+- Chores/refactor navigation #155053050 
 
 ### Patterns: (These don't need release testing as they are used in Features)
 - Features/page-header-component-#15478417
