@@ -45,7 +45,7 @@ This release includes features including the lease up application's table and so
 - Chores/refactor navigation #155053050 
 
 ### Patterns: (These don't need release testing as they are used in Features)
-- Features/page-header-component-#15478417
+- Features/page-header-component-#154784173
 - Features/dropdown button component #154784997
 - Features/react-model-component-#154785312 
 - Features/tab navigation #154785586 
