@@ -20,7 +20,7 @@ This release includes features including the lease up application's table and so
   - Features/page header integration #154064861
 - Update page layout of LAP
   - Features/page layout #157673726 
-- ApplicationS Table Status Change
+- Applications Table Status Change
   - Features/apps table status change #154064901
 - Implement Supplemental Applications tab
   - Features/supplemental applications #155206093 
