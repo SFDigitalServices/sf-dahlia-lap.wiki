@@ -32,8 +32,10 @@ This release includes features including the lease up application's table and so
   - Features/Signs user out of Salesforce and LAP application #157983608
 
 ### Chores:
-- Component Prep for Lease Up #154062910
-- Setup basic testing framework for the stack #156934719
+- Component Prep for Lease Up 
+  - Features/component prep for lease ip #154062910
+- Setup basic testing framework for the stack
+  - Chores/setup basic testing framework for the stack #156934719 
 - Chores/Leasing Agent shortForm endpoint #155602623
 - Chores/additional components #157021054
 - Chores/table columns #156586034
