@@ -52,7 +52,7 @@ This release includes features including the lease up application's table and so
 
 ---------------------
 
-## TBD LAP V1.1 Release
+## 7-11-18 LAP V1.1 Release
 Release Testing URL: https://dahlia-lapv1-full.herokuapp.com/
 ### Features
    - Implement alice griffith preference on short form application
