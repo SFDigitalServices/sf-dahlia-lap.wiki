@@ -30,6 +30,10 @@ This release includes features including the lease up application's table and so
   - Features/confirmed demographics #155196549
 - Sign user out of salesforce when signing out of LAP
   - Features/Signs user out of Salesforce and LAP application #157983608
+- Decrease loading time for application index page in LAP
+  - Features/decrease loading time application #157663604
+- Updating Applications Table filter
+  - Features/application table filter #158477512
 
 ### Chores:
 - Component Prep for Lease Up 
@@ -43,6 +47,7 @@ This release includes features including the lease up application's table and so
 - Chores/add overcommit #157123836
 - Chores/lease up nav toggle #157661530
 - Chores/refactor navigation #155053050 
+- Chores/centralized mapping #154747783
 
 ### Patterns: (These don't need release testing as they are used in Features)
 - Features/page-header-component-#154784173
