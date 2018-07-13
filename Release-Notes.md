@@ -40,14 +40,21 @@ This release includes features including the lease up application's table and so
   - Features/component prep for lease ip #154062910
 - Setup basic testing framework for the stack
   - Chores/setup basic testing framework for the stack #156934719 
-- Chores/Leasing Agent shortForm endpoint #155602623
-- Chores/additional components #157021054
-- Chores/table columns #156586034
-- Chores/refactor controller #157578818 
-- Chores/add overcommit #157123836
-- Chores/lease up nav toggle #157661530
-- Chores/refactor navigation #155053050 
-- Chores/centralized mapping #154747783
+- Update the short form API endpoint
+  - Chores/Leasing Agent shortForm endpoint #155602623
+- Create additional components for the pattern library
+  - Chores/additional components #157021054
+  - Chores/table columns #156586034
+- Refactoring controllers
+  - Chores/refactor controller #157578818 
+- Adding overcommit gem to the repo
+  - Chores/add overcommit #157123836
+- Implement ability to hide and show the lease up nav item
+  - Chores/lease up nav toggle #157661530
+- Refactor navigation code
+  - Chores/refactor navigation #155053050 
+- Create centralized place to map salesforce values
+  - Chores/centralized mapping #154747783
 
 ### Patterns: (These don't need release testing as they are used in Features)
 - Features/page-header-component-#154784173
