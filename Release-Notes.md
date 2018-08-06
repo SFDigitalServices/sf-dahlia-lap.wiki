@@ -6,7 +6,7 @@
 ***
 
 
-## TBD Lease Up Release
+## 8-6-18 Lease Up Release
 Release Testing URL: https://dahlia-lap-preprod.herokuapp.com/
 
 This release includes features including the lease up application's table and some of the supplemental application sections. (Chris to update with more details of the release in layman's terms.)
