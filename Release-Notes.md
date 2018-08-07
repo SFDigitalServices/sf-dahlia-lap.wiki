@@ -6,7 +6,7 @@
 ***
 
 
-## 8-6-18 Lease Up Release
+## 8-6-18/8-7-18 Lease Up Release
 Release Testing URL: https://dahlia-lap-preprod.herokuapp.com/
 
 This release includes features including the lease up application's table and some of the supplemental application sections. (Chris to update with more details of the release in layman's terms.)
@@ -34,6 +34,8 @@ This release includes features including the lease up application's table and so
   - Features/decrease loading time application #157663604
 - Updating Applications Table filter
   - Features/application table filter #158477512
+- Display a row per preference for all applications on lease up applications table
+  - Features/application table content update #159507940
 
 ### Chores:
 - Component Prep for Lease Up 
@@ -61,6 +63,10 @@ This release includes features including the lease up application's table and so
 - Features/dropdown button component #154784997
 - Features/react-model-component-#154785312 
 - Features/tab navigation #154785586 
+
+### Bugs: 
+- Lease up release testing bugs
+ - Bugs/lease up release bugs #159153309 
 
 ---------------------
 
