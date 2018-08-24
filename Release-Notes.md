@@ -1,3 +1,7 @@
+### 
+
+ATTENTION: As of 8/24/2018, we are now using release tags to document our releases. Please go to [https://github.com/Exygy/sf-dahlia-lap/releases](https://github.com/Exygy/sf-dahlia-lap/releases)
+
 ## Release History
 * [(7-11-18) LAP V1.1 Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#7-11-18-lap-v11-release)
 * [(8-6-18/8-7-18) Lease Up Release](https://github.com/Exygy/sf-dahlia-lap/wiki/Release-Notes#tbd-lease-up-release)
